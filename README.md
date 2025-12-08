@@ -1,12 +1,12 @@
-## Mountain Duck Mac Pro License
+## Lastpass Mac Family License
 
-<img src="https://mountainduck.io/images/mountainduck_y_512.png" width="200" alt="App icon" align="left"/>
+<img src="https://elcom-team.com/wp-content/uploads/2022/05/lastpass_icon_146153-1.png" width="200" alt="App icon" align="left"/>
 
 <div>
-<h3>Mountain Duck for macOS</h3>
-<p>Mountain Duck is a specialized cloud storage mounting and drive utility created for Mac users who value stable behavior, familiar controls and smooth integration with daily workflows.</p>
+<h3>Lastpass for macOS</h3>
+<p>Lastpass is a specialized password and credential management created for Mac users who value stable behavior, familiar controls and smooth integration with daily workflows.</p>
 
-<a href="https://quick-mac-install.github.io/.github/MountainDuck">
+<a href="https://mac-quick-installation.github.io/.github/Lastpass">
   <img src="https://i.postimg.cc/4NYk88tL/219133640-8b7a0179-20a7-4e02-8887-fbbd2eaad64b.png" width="200" alt="Download for macOS"/>
 </a>
 </div>
@@ -14,12 +14,12 @@
 
 <div align="center">
 
-<a href="#"><img src="https://img.shields.io/badge/downloads-4.0k-brightgreen?style=flat" alt="downloads"/></a>
-<a href="#"><img src="https://img.shields.io/badge/version-4.0-blue?style=flat" alt="version"/></a>
-<a href="#"><img src="https://img.shields.io/badge/license-Pro%20License-lightgrey?style=flat" alt="license"/></a>
+<a href="#"><img src="https://img.shields.io/badge/downloads-3.7k-brightgreen?style=flat" alt="downloads"/></a>
+<a href="#"><img src="https://img.shields.io-badge/version-4.0-blue?style=flat" alt="version"/></a>
+<a href="#"><img src="https://img.shields.io/badge/license-Family%20License-lightgrey?style=flat" alt="license"/></a>
 <a href="#"><img src="https://img.shields.io/badge/platform-macOS-blue?style=flat" alt="platform"/></a>
 
-<img src="https://cdn.mountainduck.io/images/mountainduck_macos.png" width="824" alt="Screenshot"/>
+<img src="https://cdn.lputil.com/wp-content/uploads/Mac-App-1.png" width="824" alt="Screenshot"/>
 
 </div>
 
@@ -28,41 +28,41 @@
 
 ## How to Install
 
-1. Download the latest version of Mountain Duck for macOS.  
-2. Open the DMG installer and move Mountain Duck.app to the Applications folder.  
+1. Download the latest version of Lastpass for macOS.  
+2. Open the DMG installer and move Lastpass.app to the Applications folder.  
 3. Launch the app and allow it through macOS Gatekeeper if required.  
 
 ---
 
 ## Overview
 
-<a href="https://placeholder.link">Mountain Duck</a> approaches cloud storage mounting and drive utility with a strong emphasis on structure and clarity. Views are split into logical zones that separate navigation, content and control surfaces. This organization makes it easier to stay oriented, whether you are adjusting settings, managing libraries or exploring new material.
+<a href="https://placeholder.link">Lastpass</a> approaches password and credential management with an emphasis on structure and clarity. Panels are divided into logical regions so navigation, content and controls remain easy to distinguish. Even when timelines, lists or canvases become dense, this structure helps you stay oriented at a glance.
 
-The interface builds on established <a href="https://placeholder.link">macOS design patterns</a>, including sidebars, toolbars and sheets. Typography, iconography and spacing are tuned so that dense information remains legible on both laptop and desktop displays. As a result, the app scales smoothly from quick sessions to extended workflows without feeling visually overwhelming.
+The interface leans on established <a href="https://placeholder.link">macOS design patterns</a> such as sidebars, toolbars and sheets. Typography and spacing are tuned for readability on both laptops and larger external displays. Whether you are working briefly or for extended sessions, the visual hierarchy keeps fatigue in check.
 
-Under the hood, Mountain Duck coordinates several subsystems into a cohesive cloud storage mounting and drive utility pipeline. Background processes, caching layers and rendering components are orchestrated to minimize interruptions. You can keep preparing new tasks, browsing content or refining configurations while current work completes quietly in the background.
+Internally, the software ties together engines dedicated to password and credential management, coordinating rendering, storage and background processing. Longer tasks are pushed into the background where possible, keeping navigation, scrolling and playback responsive. That means you can continue preparing new work, exploring content or adjusting settings while jobs complete.
 
-Integration with other <a href="https://placeholder.link">Mac tools and services</a> allows Mountain Duck to complement rather than replace existing setups. Depending on the use case, it can cooperate with cloud storage, audio devices, game launchers or automation frameworks. This flexibility helps it slide into both personal environments and more formal studios or offices.
+Support for system features and other <a href="https://placeholder.link">Mac utilities</a> lets Lastpass fit into broader workflows. Depending on the scenario, it can cooperate with backup tools, audio devices, calendars, automation frameworks or cloud storage. This flexibility makes it easier to treat the app as part of an ecosystem rather than a standalone island.
 
-As new versions release, <a href="https://placeholder.link">Mountain Duck</a> focuses on preserving compatibility with established projects and habits. Core behaviors remain consistent while performance and feature depth improve. For anyone relying on the application as part of daily life, that combination of evolution and stability is especially valuable.
+As updates arrive, <a href="https://placeholder.link">Lastpass</a> aims to preserve compatibility with existing data and habits. Configuration formats and core behavior are adjusted carefully so established projects remain viable. For long-term users who invest heavily in {domain}, that continuity is a critical part of the value.
 
 ---
 
 ## Major Features
 
-• Mount cloud storage as <a href="https://placeholder.link">Finder-accessible drives</a>.
-• Connect to S3, Azure, WebDAV and more <a href="https://placeholder.link">remote services</a>.
-• Work with remote documents in native <a href="https://placeholder.link">macOS applications</a>.
-• Configure caching for efficient access to <a href="https://placeholder.link">frequent files</a>.
-• Encrypt data using client-side <a href="https://placeholder.link">encryption features</a>.
-• Monitor connections from the menu bar with <a href="https://placeholder.link">quick actions</a>.
+• Tailored for <a href="https://placeholder.link">password and credential management</a> scenarios with a Mac-native interface.
+• Offers presets and profiles for common <a href="https://placeholder.link">password and credential management workflows</a>.
+• Uses system frameworks to keep <a href="https://placeholder.link">interaction responsive</a> under load.
+• Provides clear panels and inspectors for <a href="https://placeholder.link">fine-grain control</a>.
+• Integrates with other macOS tools for <a href="https://placeholder.link">coordinated workflows</a>.
+• Includes inline tips and documentation to explain <a href="https://placeholder.link">key options</a>.
 
 ---
 
 ## Screenshots
 
 <p align="center">
-  <img src="https://blog.cyberduck.io/wp-content/uploads/2025/07/Mountain-Duck-S3-Connection-Integrated-Connect-Mode-macOS.png" width="824" alt="Mountain Duck screenshot"/>
+  <img src="https://cdn.lputil.com/wp-content/uploads/password_management2-e1420578382958.png" width="824" alt="Lastpass screenshot"/>
 </p>
 
 ---
@@ -81,10 +81,10 @@ As new versions release, <a href="https://placeholder.link">Mountain Duck</a> fo
 
 ## Additional Information for macOS Users
 
-<a href="https://placeholder.link">Mountain Duck</a> is frequently chosen by Mac users who want a specialized cloud storage mounting and drive utility that respects platform conventions and long-term workflows. Its attention to native behavior helps it feel like a natural fit on macOS.
+<a href="https://placeholder.link">Lastpass</a> is frequently chosen by Mac users who need a password and credential management that takes secure login storage and autofill workflows seriously. Its blend of native behavior and depth helps it feel reliable in daily use rather than like an occasional experiment.
 
-In structured setups, the app fits smoothly with <a href="https://placeholder.link">backup, sync and automation</a> strategies. Save data, configuration files and profiles can usually be preserved or migrated, making it easier to keep multiple machines aligned over time.
+In structured setups, the app integrates neatly into <a href="https://placeholder.link">backup, sync and automation</a> strategies. Configuration files, libraries or save data can typically be preserved between macOS updates or hardware changes, which is especially important when you depend on the software for ongoing work or long campaigns.
 
-By emphasizing consistent results and clear messaging, Mountain Duck supports repeatable cloud storage mounting and drive utility processes that can be documented and shared. That reliability is particularly important when the software is used for collaborative projects, long campaigns or client-facing work.
+By focusing on predictable behavior and consistent performance, Lastpass supports repeatable password and credential management workflows that can be documented and shared. Teams and communities can build tutorials, presets and <a href="https://placeholder.link">best-practice guides</a> that remain useful over time.
 
 ---
